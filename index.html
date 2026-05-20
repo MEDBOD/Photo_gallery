@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <meta property="og:title" content="photo gallery">
+    <meta property="og:description" content="photo gallery that generates a number of random photos">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="###">
+</head>
+<body>
+    <main>
+        <h1>Photo Gallery</h1>
+        <p>Enter the number of photos</p>
+        <input type="number"name="chosen_number" value=2 min="1" max="10" id="input">
+        <small class="errorMessage" id="errorMessage">error message</small>
+        <button type="submit" id="btn">GET PHOTOS</button>
+        <div class="gallery" id="gallery">
+            
+        </div>
+    </main>
+    <script src="index.js"></script>
+</body>
+</html>
